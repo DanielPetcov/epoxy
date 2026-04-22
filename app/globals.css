@@ -1,0 +1,94 @@
+@import "tailwindcss";
+
+:root {
+  --font-display:
+    "Iowan Old Style", "Palatino Linotype", "Book Antiqua", Georgia, serif;
+  --font-body: Aptos, "Segoe UI", system-ui, sans-serif;
+  --color-stone: #1a1a18;
+  --color-concrete: #2d2d2a;
+  --color-ash: #4a4a45;
+  --color-dust: #8a8a82;
+  --color-bone: #e8e4dc;
+  --color-cream: #f5f2ec;
+  --color-gold: #c9a84c;
+  --color-gold-light: #e8c97a;
+  --color-white: #faf9f7;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  min-height: 100vh;
+  overflow-x: clip;
+  font-family: var(--font-body);
+  line-height: 1.5;
+  color: var(--color-bone);
+  background-color: var(--color-stone);
+  text-rendering: optimizeLegibility;
+}
+
+body::selection {
+  background: rgb(201 168 76 / 0.3);
+}
+
+img {
+  display: block;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+.site-shell {
+  width: min(100%, 80rem);
+  margin-inline: auto;
+  padding-inline: clamp(1.25rem, 3vw, 2rem);
+}
+
+.section-space {
+  padding-block: clamp(5rem, 8vw, 7rem);
+}
+
+.section-heading {
+  display: grid;
+  gap: 0.875rem;
+}
+
+.section-copy {
+  max-width: 42rem;
+}
+
+.gold-text {
+  color: var(--color-gold);
+}
+
+.section-divider {
+  width: 60px;
+  height: 2px;
+  background: var(--color-gold);
+  margin: 1.5rem 0;
+}
+
+.section-divider-center {
+  width: 60px;
+  height: 2px;
+  background: var(--color-gold);
+  margin: 1.5rem auto;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
