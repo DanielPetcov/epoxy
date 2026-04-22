@@ -74,7 +74,10 @@ export default function ContactForm() {
                 Contact Information
               </h3>
               <div className="space-y-5">
-                <a href="tel:+15551234567" className="group flex items-start gap-4">
+                <a
+                  href="tel:+15551234567"
+                  className="group flex items-start gap-4"
+                >
                   <div className="flex h-10 w-10 flex-shrink-0 items-center justify-center bg-[#2d2d2a] transition-colors duration-300 group-hover:bg-[#c9a84c]">
                     <Phone
                       size={16}
@@ -92,7 +95,7 @@ export default function ContactForm() {
                 </a>
 
                 <a
-                  href="mailto:info@procoatfloors.com"
+                  href="mailto:office.epoxycons@gmail.com"
                   className="group flex items-start gap-4"
                 >
                   <div className="flex h-10 w-10 flex-shrink-0 items-center justify-center bg-[#2d2d2a] transition-colors duration-300 group-hover:bg-[#c9a84c]">
@@ -106,7 +109,7 @@ export default function ContactForm() {
                       Email
                     </p>
                     <p className="font-medium text-[#faf9f7] transition-colors group-hover:text-[#c9a84c]">
-                      info@procoatfloors.com
+                      office.epoxycons@gmail.com
                     </p>
                   </div>
                 </a>
@@ -139,7 +142,9 @@ export default function ContactForm() {
                 ].map((row) => (
                   <div key={row.day} className="flex justify-between gap-4">
                     <span className="text-[#8a8a82]">{row.day}</span>
-                    <span className="text-right text-[#faf9f7]">{row.hours}</span>
+                    <span className="text-right text-[#faf9f7]">
+                      {row.hours}
+                    </span>
                   </div>
                 ))}
               </div>
@@ -173,7 +178,11 @@ export default function ContactForm() {
                 </button>
               </div>
             ) : (
-              <form onSubmit={handleSubmit(onSubmit)} className="space-y-5" noValidate>
+              <form
+                onSubmit={handleSubmit(onSubmit)}
+                className="space-y-5"
+                noValidate
+              >
                 <div className="grid grid-cols-1 gap-5 sm:grid-cols-2">
                   <div>
                     <label className="mb-2 block text-xs uppercase tracking-widest text-[#8a8a82]">
@@ -186,7 +195,9 @@ export default function ContactForm() {
                       className="w-full border border-[#4a4a45] bg-[#1a1a18] px-4 py-3 text-sm text-[#faf9f7] outline-none transition-colors duration-200 placeholder:text-[#4a4a45] hover:border-[#8a8a82] focus:border-[#c9a84c]"
                     />
                     {errors.name && (
-                      <p className="mt-1 text-xs text-red-400">{errors.name.message}</p>
+                      <p className="mt-1 text-xs text-red-400">
+                        {errors.name.message}
+                      </p>
                     )}
                   </div>
 
@@ -201,7 +212,9 @@ export default function ContactForm() {
                       className="w-full border border-[#4a4a45] bg-[#1a1a18] px-4 py-3 text-sm text-[#faf9f7] outline-none transition-colors duration-200 placeholder:text-[#4a4a45] hover:border-[#8a8a82] focus:border-[#c9a84c]"
                     />
                     {errors.phone && (
-                      <p className="mt-1 text-xs text-red-400">{errors.phone.message}</p>
+                      <p className="mt-1 text-xs text-red-400">
+                        {errors.phone.message}
+                      </p>
                     )}
                   </div>
                 </div>
@@ -217,7 +230,9 @@ export default function ContactForm() {
                     className="w-full border border-[#4a4a45] bg-[#1a1a18] px-4 py-3 text-sm text-[#faf9f7] outline-none transition-colors duration-200 placeholder:text-[#4a4a45] hover:border-[#8a8a82] focus:border-[#c9a84c]"
                   />
                   {errors.email && (
-                    <p className="mt-1 text-xs text-red-400">{errors.email.message}</p>
+                    <p className="mt-1 text-xs text-red-400">
+                      {errors.email.message}
+                    </p>
                   )}
                 </div>
 
@@ -240,7 +255,9 @@ export default function ContactForm() {
                     <option value="other">Other / Not Sure</option>
                   </select>
                   {errors.service && (
-                    <p className="mt-1 text-xs text-red-400">{errors.service.message}</p>
+                    <p className="mt-1 text-xs text-red-400">
+                      {errors.service.message}
+                    </p>
                   )}
                 </div>
 
@@ -255,7 +272,9 @@ export default function ContactForm() {
                     className="w-full resize-none border border-[#4a4a45] bg-[#1a1a18] px-4 py-3 text-sm text-[#faf9f7] outline-none transition-colors duration-200 placeholder:text-[#4a4a45] hover:border-[#8a8a82] focus:border-[#c9a84c]"
                   />
                   {errors.message && (
-                    <p className="mt-1 text-xs text-red-400">{errors.message.message}</p>
+                    <p className="mt-1 text-xs text-red-400">
+                      {errors.message.message}
+                    </p>
                   )}
                 </div>
 

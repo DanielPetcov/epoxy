@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import "./globals.css";
 
 export const metadata: Metadata = {
-  title: "ProCoat Floors | Professional Concrete Coating & Floor Solutions",
+  title: "EpoxyCons Floors | Professional Concrete Coating & Floor Solutions",
   description:
     "Family-owned concrete preparation and coating specialists. Epoxy flooring, industrial coatings, garage floor systems - durable, clean, built to last. Get a free quote today.",
   keywords: [
@@ -14,7 +14,7 @@ export const metadata: Metadata = {
     "concrete floor solutions",
   ],
   openGraph: {
-    title: "ProCoat Floors | Professional Concrete Coating & Floor Solutions",
+    title: "EpoxyCons Floors | Professional Concrete Coating & Floor Solutions",
     description:
       "Family-owned concrete preparation and coating specialists. Durable. Clean. Built to last.",
     type: "website",
@@ -22,7 +22,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "ProCoat Floors | Professional Concrete Coating",
+    title: "EpoxyCons Floors | Professional Concrete Coating",
     description: "Durable. Clean. Built to last. Get a free quote today.",
   },
   robots: {

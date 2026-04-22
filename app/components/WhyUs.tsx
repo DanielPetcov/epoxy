@@ -60,7 +60,7 @@ export default function WhyUs() {
                 Our Difference
               </p>
               <h2 className="font-[family-name:var(--font-display)] text-4xl font-bold text-[#faf9f7] md:text-5xl">
-                Why Choose ProCoat?
+                Why Choose EpoxyCons?
               </h2>
               <div className="section-divider" />
               <p className="mb-10 text-base leading-relaxed text-[#8a8a82]">

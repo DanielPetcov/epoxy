@@ -21,13 +21,13 @@ export default function Footer() {
                 </span>
               </div>
               <span className="font-[family-name:var(--font-display)] text-xl font-bold tracking-wide text-[#faf9f7]">
-                ProCoat<span className="text-[#c9a84c]">.</span>
+                EpoxyCons<span className="text-[#c9a84c]">.</span>
               </span>
             </div>
             <p className="max-w-xs text-sm leading-relaxed text-[#8a8a82]">
-              Family-owned concrete preparation and coating specialists. We
-              work with our clients to tailor lasting solutions across a wide
-              variety of industries.
+              Family-owned concrete preparation and coating specialists. We work
+              with our clients to tailor lasting solutions across a wide variety
+              of industries.
             </p>
           </div>
 
@@ -62,11 +62,11 @@ export default function Footer() {
                 (555) 123-4567
               </a>
               <a
-                href="mailto:info@procoatfloors.com"
+                href="mailto:office.epoxycons@gmail.com"
                 className="flex items-center gap-3 text-sm text-[#8a8a82] transition-colors hover:text-[#c9a84c]"
               >
                 <Mail size={14} className="text-[#c9a84c]" />
-                info@procoatfloors.com
+                office.epoxycons@gmail.com
               </a>
             </div>
           </div>
@@ -74,7 +74,7 @@ export default function Footer() {
 
         <div className="mt-12 flex flex-col items-center justify-between gap-4 border-t border-[#2d2d2a] pt-8 md:flex-row">
           <p className="text-xs text-[#4a4a45]">
-            Copyright {new Date().getFullYear()} ProCoat Floors. All rights
+            Copyright {new Date().getFullYear()} EpoxyCons Floors. All rights
             reserved.
           </p>
           <p className="text-xs text-[#4a4a45]">

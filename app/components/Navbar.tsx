@@ -52,7 +52,7 @@ export default function Navbar() {
             </span>
           </div>
           <span className="font-[family-name:var(--font-display)] text-xl font-bold tracking-wide text-[#faf9f7]">
-            ProCoat<span className="text-[#c9a84c]">.</span>
+            EpoxyCons<span className="text-[#c9a84c]">.</span>
           </span>
         </a>
 
